@@ -179,3 +179,7 @@ Built with open-source libraries:
 ## License
 
 [MIT License](LICENSE) — © 2026 Martin Pavion
+
+## Spec
+
+SPEC.md is the project's spec. Update it, and its Last updated date, in the same pull request as any change to what the project does, how it runs, its limits or what's next.
